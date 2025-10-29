@@ -1,0 +1,14 @@
+C:\Users\pc\source\repos\registrosclc\registrosclc\bin\Debug\registrosclc.exe.config
+C:\Users\pc\source\repos\registrosclc\registrosclc\bin\Debug\registrosclc.exe
+C:\Users\pc\source\repos\registrosclc\registrosclc\bin\Debug\registrosclc.pdb
+C:\Users\pc\source\repos\registrosclc\registrosclc\obj\Debug\registrosclc.csprojAssemblyReference.cache
+C:\Users\pc\source\repos\registrosclc\registrosclc\obj\Debug\registrosclc.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\registrosclc\registrosclc\obj\Debug\registrosclc.exe
+C:\Users\pc\source\repos\registrosclc\registrosclc\obj\Debug\registrosclc.pdb
+C:\UNIVERSIDAD\semestre 3\introduccion a la programacion\Nueva carpeta (5)\REGISTROS_VIAJES\registrosclc\registrosclc\bin\Debug\registrosclc.exe.config
+C:\UNIVERSIDAD\semestre 3\introduccion a la programacion\Nueva carpeta (5)\REGISTROS_VIAJES\registrosclc\registrosclc\bin\Debug\registrosclc.exe
+C:\UNIVERSIDAD\semestre 3\introduccion a la programacion\Nueva carpeta (5)\REGISTROS_VIAJES\registrosclc\registrosclc\bin\Debug\registrosclc.pdb
+C:\UNIVERSIDAD\semestre 3\introduccion a la programacion\Nueva carpeta (5)\REGISTROS_VIAJES\registrosclc\registrosclc\obj\Debug\registrosclc.csproj.AssemblyReference.cache
+C:\UNIVERSIDAD\semestre 3\introduccion a la programacion\Nueva carpeta (5)\REGISTROS_VIAJES\registrosclc\registrosclc\obj\Debug\registrosclc.csproj.CoreCompileInputs.cache
+C:\UNIVERSIDAD\semestre 3\introduccion a la programacion\Nueva carpeta (5)\REGISTROS_VIAJES\registrosclc\registrosclc\obj\Debug\registrosclc.exe
+C:\UNIVERSIDAD\semestre 3\introduccion a la programacion\Nueva carpeta (5)\REGISTROS_VIAJES\registrosclc\registrosclc\obj\Debug\registrosclc.pdb
